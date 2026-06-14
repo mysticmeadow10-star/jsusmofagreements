@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+  <p>Sum of arguments and Math objects</p>
+  <p id="demo"></p>
+
+  <script>
+    function sumAll() {
+      let sum = 0;
+      for (let i = 0; i < arguments.length; i++) {
+        sum += arguments[i];
+      }
+      return sum;
+    }
+
+
+    document.getElementById("demo").innerHTML = sumAll(1, 123, 500, 115, 44, 88);
+
+    
+    let degrees = 45 * (Math.PI / 180);
+
+    let value = Math.sin(degrees);
+    document.write("Sin 45 is : " + value + "<br>");
+
+    let value1 = Math.cos(degrees);
+    document.write("Cos 45 is : " + value1 + "<br>");
+
+    let value2 = Math.tan(degrees);
+    document.write("Tan 45 is : " + value2 + "<br>");
+  </script>
+</body>
+</html>
